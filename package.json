@@ -48,7 +48,7 @@
     "@angular/compiler-cli": "^22.2.6",
     "@eslint/js": "^10.0.1",
     "angular-eslint": "^22.7.0",
-    "@typescript-eslint/types": "^8.73.0",
+    "@typescript-eslint/types": "^8.74.0",
     "@typescript-eslint/utils": "^8.73.0",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
