@@ -46,10 +46,18 @@
     ora "9.4.1"
     rxjs "7.8.2"
 
-"@angular-eslint/builder@22.7.0", "@angular-eslint/builder@^22.7.0":
+"@angular-eslint/builder@22.7.0":
   version "22.7.0"
   resolved "https://registry.yarnpkg.com/@angular-eslint/builder/-/builder-22.7.0.tgz#a58abee73cb70d31224c083a746bd149f4c92397"
   integrity sha512-LmnhgBMdQc4J121LrHSwPbRv89kFIiPv5yf3ar1lIjhSFdnMfnWdR5M823/BRsdKQ755Oubcg5b8Z2H7/7irDg==
+  dependencies:
+    "@angular-devkit/architect" ">= 0.2200.0 < 0.2300.0"
+    "@angular-devkit/core" ">= 22.0.0 < 23.0.0"
+
+"@angular-eslint/builder@^22.8.0":
+  version "22.8.0"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/builder/-/builder-22.8.0.tgz#798a96be673f6644293756a3b88198b28102618e"
+  integrity sha512-A6DocmcoqdVwWDeSQ3h/qdj/v2lly2Yu4l0ccC2J46JR93k89bdHaj8DwM1pel7KyGyOYPnNw95iwr7T4GEUSA==
   dependencies:
     "@angular-devkit/architect" ">= 0.2200.0 < 0.2300.0"
     "@angular-devkit/core" ">= 22.0.0 < 23.0.0"
