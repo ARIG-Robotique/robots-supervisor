@@ -2752,10 +2752,10 @@ keyv@^5.6.0:
   dependencies:
     "@keyv/serialize" "^1.1.1"
 
-konva@^10.11.0:
-  version "10.11.0"
-  resolved "https://registry.yarnpkg.com/konva/-/konva-10.11.0.tgz#8fccd7941aa1a380be4380add06718a62dda7543"
-  integrity sha512-3Te24Caj6WC0S1YWkhzuU0EnupYm+QTKQ1YDIG396eVUPVVNfhrqmZ+8WHtct8Eb2FKAIqOQSd1Z9bm5s7aMyw==
+konva@^10.12.0:
+  version "10.12.0"
+  resolved "https://registry.yarnpkg.com/konva/-/konva-10.12.0.tgz#ff779f41c5f16df3a1bfad938c4df4052865e4ab"
+  integrity sha512-fpiXwisFo5IV1Q7JyR18E8nWZbNiyFMNtYsk9cp4NrCbxT7FuzstzVjMBE072OyD1uwsuOvqBvHmO+G9la35Iw==
 
 levn@^0.4.1:
   version "0.4.1"
