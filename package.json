@@ -43,7 +43,7 @@
     "@angular-devkit/core": "^22.3.0",
     "@angular-eslint/builder": "^22.8.0",
     "@angular-eslint/schematics": "^22.8.0",
-    "@angular-eslint/template-parser": "^22.7.0",
+    "@angular-eslint/template-parser": "^22.8.0",
     "@angular/cli": "^22.2.7",
     "@angular/compiler-cli": "^22.2.6",
     "@eslint/js": "^10.0.1",
